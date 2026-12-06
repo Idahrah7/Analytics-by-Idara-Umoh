@@ -72,11 +72,13 @@ Developed a Power BI report exploring customer segments and patterns in customer
 
 ---
 
-### 05 — Healthcare Survey & Product Insights — Ceeravo
+### 05 — [Healthcare Survey & Product Insights — Ceeravo](05%20Healthcare%20Survey%20%26%20Product%20Insights%20-%20Ceeravo/README.md)
 
-**Excel • Survey Research • Data Visualization**
+**Excel • Survey Research • Product Insights**
 
 Analyzed **177 survey responses** to investigate emergency healthcare challenges, patient preferences, and interest in a hospital-matching platform. Findings contributed to product research and planning.
+
+**[View project analysis and deliverables](05%20Healthcare%20Survey%20%26%20Product%20Insights%20-%20Ceeravo/README.md)**
 
 ---
 
