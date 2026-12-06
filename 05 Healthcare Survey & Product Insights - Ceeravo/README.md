@@ -105,14 +105,16 @@ As part of the Ceeravo team, my contributions included:
 
 | File | Description |
 | --- | --- |
-| `Smart Matching Platform Responses.xlsx` | Cleaned survey data and analysis workbook |
-| `Ceeravo Survey Final Analysis.docx` | Written research findings |
-| `Ceeravo Survey Findings.pptx` | Presentation of survey findings |
+| [Smart Matching Platform Responses.xlsx](Smart%20Matching%20Platform%20Responses.xlsx) | Survey data and analysis workbook |
+| [Ceeravo Survey Final Analysis.docx](Ceeravo%20Survey%20Final%20Analysis.docx) | Written research findings |
+| [Ceeravo Survey Findings.pptx](Ceeravo%20Survey%20Findings.pptx) | Presentation of survey findings |
 | `images/` | Screenshots of key analysis findings |
 
 ## Project Context
 
 Ceeravo is a collaborative product initiative exploring how technology can improve access to relevant healthcare information and hospital services. This analysis contributed to understanding potential users' needs and informing the direction of the proposed platform.
+
+This portfolio project presents selected analytical work and aggregated findings. Respondent-level information should only be shared in a form that protects participants' privacy and is consistent with the permissions and expectations under which the survey data was collected.
 
 ---
 
