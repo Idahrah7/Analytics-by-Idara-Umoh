@@ -6,7 +6,7 @@
 
 Hi, I'm **Idara Umoh**, a data analyst focused on transforming data into meaningful insights that support better decisions.
 
-I use **Excel, SQL, and Power BI** for data cleaning, transformation, exploratory analysis, and visualization. My projects explore business challenges across workforce management, customer retention, sales performance, and healthcare research.
+I use **Excel, SQL, and Power BI** for data cleaning, transformation, exploratory analysis, and visualization. My projects explore business challenges across workforce management, customer retention, sales performance, customer behaviour, and healthcare research.
 
 I enjoy working through the entire analytical process—from understanding a problem and preparing data to identifying patterns, building dashboards, and communicating actionable findings.
 
@@ -14,7 +14,7 @@ I enjoy working through the entire analytical process—from understanding a pro
 
 | Tool | Skills |
 | --- | --- |
-|  **Excel** | Power Query, Power Pivot, PivotTables, PivotCharts, formulas, dashboards |
+| **Excel** | Power Query, Power Pivot, PivotTables, PivotCharts, formulas, dashboards |
 | **SQL Server** | Data cleaning, joins, CTEs, window functions, aggregations |
 | **Power BI** | Data modelling, DAX, interactive dashboards, reporting |
 
@@ -62,13 +62,15 @@ Built an interactive Excel dashboard with KPI cards, sales trends, product compa
 
 ---
 
-### 04 — [Customer Segmentation Analysis](https://github.com/Idahrah7/M4ace-Data-analysis/blob/main/Customer_Segmetation_Project_IdaraUmoh.pbix)
+### 04 — [Customer Segmentation Analysis](04%20Customer%20Segmentation/README.md)
 
-**Power BI**
+**Power BI • DAX • RFM Analysis**
 
-Developed a Power BI report exploring customer segments and patterns in customer data.
+Applied quantile-based Recency, Frequency, and Monetary (RFM) analysis to **2,213 customer records**, classifying customers into six behavioural segments and exploring marketing campaign acceptance patterns.
 
-**[View Power BI project](https://github.com/Idahrah7/M4ace-Data-analysis/blob/main/Customer_Segmetation_Project_IdaraUmoh.pbix)**
+![Customer Segmentation Dashboard](04%20Customer%20Segmentation/Customer%20Segmentation%20Dashboard..jpg)
+
+**[View project README](04%20Customer%20Segmentation/README.md) • [View Power BI report](04%20Customer%20Segmentation/Customer%20Segmentation%20Analysis.pbix)**
 
 ---
 
