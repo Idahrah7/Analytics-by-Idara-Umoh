@@ -82,14 +82,6 @@ Analyzed **177 survey responses** to investigate emergency healthcare challenges
 
 **[View project analysis and deliverables](05%20Healthcare%20Survey%20%26%20Product%20Insights%20-%20Ceeravo/README.md)**
 
----
-
-### 06 — Financial Risk & Loan Portfolio Analysis
-
-**SQL Server • Power BI • Planned**
-
-Planned analysis of lending data to investigate repayment behaviour, delinquency, default rates, and credit risk across borrower segments.
-
 ## Professional Training
 
 **Data Analysis — Six-Month Tech-Mentorship Program**
