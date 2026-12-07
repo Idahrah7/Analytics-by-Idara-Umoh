@@ -40,37 +40,37 @@ The research explored respondents' emergency healthcare experiences, hospital se
 
 Examined the demographic characteristics of survey participants to understand the composition of the sample.
 
-![Respondent Demographics](images/01-respondent-demographics.jpg)
+<img width="941" height="488" alt="01-respondent-demographics" src="https://github.com/user-attachments/assets/9ff4dd9c-279b-4d21-911c-5d5ae60e1386" />
 
 ### 2. Emergency Healthcare Access
 
 Analysed emergency healthcare experiences, hospital selection behaviour and situations where respondents encountered hospitals unable to provide the required treatment.
+<img width="1336" height="533" alt="02 - Emergency Acess" src="https://github.com/user-attachments/assets/76570865-2eb6-4931-8be1-0ea515dd82bd" />
 
-![Emergency Access](images/02-emergency-access.jpg)
 
 ### 3. Platform Adoption
 
 Evaluated respondents' willingness to use the proposed hospital-matching platform and their preferred ways of accessing the service.
+<img width="1006" height="295" alt="03 - Platform Adoption" src="https://github.com/user-attachments/assets/bfe0cf8f-dd42-4a79-a773-07c86f562266" />
 
-![Platform Adoption](images/03-platform-adoption.jpg)
 
 ### 4. Features & Trust Factors
 
 Identified the platform capabilities respondents valued most, alongside the information and assurances that could influence their trust in the service.
-
-![Features and Trust](images/04-features-and-trust.jpg)
+<img width="1040" height="488" alt="04 - Features and Trust" src="https://github.com/user-attachments/assets/8529b0ef-1184-4cde-ae37-24cd75779ddd" />
 
 ### 5. Location & Accessibility
 
 Explored respondents' willingness to share location information and their preferences regarding location-based hospital recommendations.
 
-![Location Access](images/05-location-access.jpg)
+<img width="561" height="277" alt="05 - Location Access " src="https://github.com/user-attachments/assets/1ab919cc-970a-4888-96b0-97f193155630" />
+
 
 ### 6. What Users Asked For
 
 Reviewed open-ended responses to identify suggestions, expectations and recurring needs that could inform the platform's development.
 
-![What Users Asked For](images/06-user-suggestions.jpg)
+<img width="458" height="320" alt="06 - Open Ended Feedback" src="https://github.com/user-attachments/assets/816e336b-246c-44f8-a4b5-ae930914e23b" />
 
 ## Recommendations
 
